@@ -1,8 +1,0 @@
-main{font-family:system-ui,sans-serif;margin:2rem}
-form{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
-input,button,select{padding:.5rem}
-.pipeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
-.colonne{background:#f4f4f5;border-radius:8px;padding:.75rem}
-.carte{background:#fff;border-radius:8px;padding:.75rem;margin-bottom:.5rem;display:flex;flex-direction:column;gap:.25rem}
-.rappels{background:#fff7ed;border:1px solid #fdba74;border-radius:8px;padding:.75rem 1rem}
-.erreur{color:#b91c1c}
